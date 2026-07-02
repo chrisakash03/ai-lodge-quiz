@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" role="img" aria-label="The Frequency">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#081820"/>
+      <stop offset="100%" stop-color="#0a0a0f"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="480" fill="url(#bg)"/>
+  <circle cx="200" cy="200" r="80" fill="none" stroke="#38BDF8" stroke-width="3" opacity="0.6"/>
+  <text x="200" y="220" text-anchor="middle" font-size="72" fill="#38BDF8">0</text>
+  <text x="200" y="340" text-anchor="middle" font-family="system-ui,sans-serif" font-size="28" font-weight="600" fill="#38BDF8">The Frequency</text>
+</svg>
