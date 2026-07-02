@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+credentials.json
+**/secrets.*
+
+# Editor and IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.cursor/
+
+# Logs and caches
+*.log
+.npm/
+node_modules/
+
+# OS
+Thumbs.db
+Desktop.ini
